@@ -1,0 +1,20 @@
+
+---
+
+## 📌 3️⃣ `config.yaml` (this is professional 🔥)
+
+```yaml
+# training settings
+batch_size: 4
+num_workers: 2
+image_size: 256
+
+# paths
+data_dir: "data/boston_1800s/"
+save_dir: "experiments/run1/"
+
+# model config
+model:
+  name: "WCT2"
+  use_pretrained: true
+  fusion: false
